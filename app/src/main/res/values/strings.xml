@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Glaze Mate</string>
+    <string name="app_subtitle">Ronin Glaze R-7145 Companion</string>
+
+    <string name="nav_device">Device</string>
+    <string name="nav_sound">Sound</string>
+    <string name="nav_tools">Finder</string>
+    <string name="nav_controls">Guide</string>
+
+    <string name="cd_hero_earbuds">Ronin Glaze R-7145 matte black earbuds and charging case</string>
+    <string name="cd_bluetooth_icon">Bluetooth connection status</string>
+    <string name="cd_battery_icon">Battery indicator</string>
+    <string name="cd_eq_icon">Equalizer</string>
+    <string name="cd_finder_icon">Earbud finder radar</string>
+    <string name="cd_refresh">Refresh Bluetooth devices</string>
+    <string name="cd_settings">Open Bluetooth settings</string>
+    <string name="cd_stop_audio">Stop audio tone</string>
+    <string name="cd_back">Navigate back</string>
+
+    <string name="action_grant_bt">Allow Bluetooth</string>
+    <string name="action_open_bt_settings">Bluetooth Settings</string>
+    <string name="action_select_device">Select Device</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+
+    <string name="finder_safety_warning">Remove earbuds from your ears before playing Loud Ping.</string>
+    <string name="unofficial_disclaimer">Unofficial companion utility designed for Ronin Glaze R-7145. Android Bluetooth status, system EQ, bass boost, stereo finder, and charge timer run natively on device. Individual L/R/case battery percentages and factory touch remapping require the manufacturer\'s proprietary protocol.</string>
+    <string name="enc_honesty_note">Glaze R-7145 uses AI Quad-Mic ENC for crystal-clear voice calls and meetings. It does not include hardware Active Noise Cancellation (ANC) or Transparency Mode.</string>
+</resources>

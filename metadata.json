@@ -1,0 +1,6 @@
+{
+  "name": "Glaze Mate",
+  "description": "Unofficial companion app for Ronin Glaze R-7145 earbuds with real Bluetooth monitoring, Android equalizer, stereo finder, and smart case tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
